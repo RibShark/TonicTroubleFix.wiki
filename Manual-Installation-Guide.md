@@ -7,8 +7,9 @@ Copy the **videos** and **GAMEDATA** folder from the CD into the folder that you
 ## If you have not yet installed the game
 Copy the folders **Demos**, **DLL**, **GAMEDATA**, and **videos**, as well as the file **TonicTrouble.exe** to the folder you wish to install the game in.
 ***
-After copying the files, go to the **GAMEDATA\World\Sound** folder, and move the files in the folder corresponding to your game language into the **GAMEDATA\World\Sound** folder.
-![](https://i.postimg.cc/gk0YYGCf/image.png)
+<!--After copying the files, go to the **GAMEDATA\World\Sound** folder, and move the files in the folder corresponding to your game language into the **GAMEDATA\World\Sound** folder.
+![](https://i.postimg.cc/gk0YYGCf/image.png)-->
+After copying the files, go to the **GAMEDATA\World\Sound** folder, and rename the language folder in there to "English" (if it isn't already named that).
 
 # 2. Install Tonic Trouble Fix
 Download the [latest release](https://github.com/RibShark/TonicTroubleFix/releases/latest) of Tonic Trouble Fix from the releases page, then copy the files in the ZIP into the same folder as **TonicTrouble.exe**.
