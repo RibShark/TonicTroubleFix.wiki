@@ -11,11 +11,11 @@ After copying the files, go to the **GAMEDATA\World\Sound** folder, and move the
 ![](https://i.postimg.cc/gk0YYGCf/image.png)
 
 # 2. Install Tonic Trouble Fix
-Download the [latest release](https://github.com/RibShark/TonicTroubleFix/releases/latest) of Tonic Trouble Fix from the releases page, then copy the files in the ZIP into the same folder as **TonicTrouble.exe**.
+Download the [latest standalone ZIP release](https://github.com/RibShark/TonicTroubleFix/releases/latest) of Tonic Trouble Fix from the releases page, then copy the files in the ZIP into the same folder as **TonicTrouble.exe**.
 
 The game folder should look like this once you are done:
 
 ![](https://i.postimg.cc/9fr8M7L6/41-E477-F5-E8-F8-4-CB1-AFB2-B42812-EC1-E8-F.png)
 
 # 3. Configure the game
-Run **ttconfig.exe** to configure the game. Note that you must run **ttconfig.exe** and save the configuration files at least once before opening the game, otherwise the game will get stuck. This will be fixed in a future update.
+Run **ttconfig.exe** to configure the game before launching **TonicTrouble.exe** for the first time.
